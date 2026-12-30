@@ -5,6 +5,24 @@ import Animated, { FadeInDown } from 'react-native-reanimated';
 
 const EMAILS = [
   {
+    id: '9',
+    from: 'MCO Bengaluru',
+    email: 'mco-bengaluru@airforce.gov.in',
+    subject: 'LTC Rail Booking Confirmation: Train No. 12392 (NDLS–MB) on 31.12.2026',
+    time: '30 Dec 2026, 02:58 PM',
+    read: false,
+    body: `To Flight Lieutenant Rishabh Tripathi,
+
+Reference your Leave Travel Concession (LTC) requisition, rail reservation is hereby confirmed for your dependent father, Mr. Jitender Tripathi, for journey from NDLS to MB on 31 December 2026 by Train No. 12392 (Shramjivi Express).
+
+The admissible LTC amount of Rs. 738.24 shall be duly adjusted from your monthly payroll in accordance with extant Government of India and Indian Air Force regulations.
+
+Issued for your information and record.
+
+Thank you.
+Movement Control Office (MCO), Bengaluru`,
+  },
+  {
     id: '8',
     from: 'Flight Operations',
     email: 'flight.operations@airforce.gov.in',
